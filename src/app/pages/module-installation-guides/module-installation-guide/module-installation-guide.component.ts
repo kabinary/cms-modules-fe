@@ -13,7 +13,7 @@ export class ModuleInstallationGuideComponent {
   @Input() moduleName: string = 'Kabinary';
   @Input() moduleDemoRoute: string = "";
   @Input() moduleLicenseRoute: string = "";
-  modulesDownloadsRepository: string = "https://github.com/oumarkb/cms-modules-downloads/tree/main/downloads";
+  modulesDownloadsRepository: string = "https://github.com/kabinary/cms-modules-downloads/tree/main/downloads";
   
   appRoutes: typeof AppRoutes = AppRoutes;
   joomlaExtensionsDirectoryUrl: string = "https://extensions.joomla.org";
